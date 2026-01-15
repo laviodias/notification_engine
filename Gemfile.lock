@@ -274,7 +274,7 @@ GEM
     pp (0.6.3)
       prettyprint
     prettyprint (0.2.0)
-    prism (1.7.0)
+    prism (1.8.0)
     psych (5.3.1)
       date
       stringio
@@ -390,7 +390,7 @@ GEM
     ruby-vips (2.3.0)
       ffi (~> 1.12)
       logger
-    searchkick (6.0.2)
+    searchkick (6.0.3)
       activemodel (>= 7.2)
     securerandom (0.4.1)
     sidekiq (8.1.0)
